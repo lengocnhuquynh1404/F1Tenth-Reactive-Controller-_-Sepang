@@ -794,6 +794,8 @@ The following evidence should be included:
 - CSV performance records.
 ### Video Evidence
 (https://www.youtube.com/watch?v=vlf3WmrxJrc)
+### CSV file
+https://drive.google.com/drive/folders/1iEspNBcV-qqVILNsK6Bd3kREVZVoQSlg?usp=sharing       
 ## 10. Conclusion
 
 This project implements an enhanced Follow-the-Gap reactive controller for autonomous navigation in the F1TENTH simulation environment.
